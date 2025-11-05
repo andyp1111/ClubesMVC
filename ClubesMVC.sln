@@ -5,6 +5,8 @@ VisualStudioVersion = 17.14.36518.9
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ClubesMVC", "ClubesMVC\ClubesMVC.csproj", "{80D7B380-D980-4F90-8A74-CBE064DA8AED}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ClubesApi", "..\..\..\Desktop\Proyecto Club\ClubesApi\ClubesApi\ClubesApi.csproj", "{51077F35-9D58-D682-EB51-7F99B74A2FB8}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -15,6 +17,10 @@ Global
 		{80D7B380-D980-4F90-8A74-CBE064DA8AED}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{80D7B380-D980-4F90-8A74-CBE064DA8AED}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{80D7B380-D980-4F90-8A74-CBE064DA8AED}.Release|Any CPU.Build.0 = Release|Any CPU
+		{51077F35-9D58-D682-EB51-7F99B74A2FB8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{51077F35-9D58-D682-EB51-7F99B74A2FB8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{51077F35-9D58-D682-EB51-7F99B74A2FB8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{51077F35-9D58-D682-EB51-7F99B74A2FB8}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
