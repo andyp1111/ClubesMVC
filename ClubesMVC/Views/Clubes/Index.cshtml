@@ -1,0 +1,36 @@
+﻿@model List<ClubesMVC.Models.Club>
+
+@{
+    ViewData["Title"] = "Lista de Clubes";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Lista de Clubes</h1>
+    <p>Datos consumidos en tiempo real desde la API.</p>
+</div>
+
+<hr />
+
+<table class="table table-striped table-bordered">
+    <thead class="thead-dark">
+        <tr>
+            <th>ID</th>
+            <th>Nombre del Club</th>
+            <th>Socios</th>
+            <th>Títulos</th>
+            <th>Fundación</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var club in Model)
+        {
+            <tr>
+                <td>@club.ClubId</td>
+                <td>@club.Nombre</td>
+                <td>@club.CantidadSocios</td>
+                <td>@club.CantidadTitulos</td>
+                <td>@club.FechaFundacion.ToShortDateString()</td>
+            </tr>
+        }
+    </tbody>
+</table>
